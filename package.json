@@ -12,6 +12,7 @@
     "OVERVIEW.md",
     "README.md",
     "LICENSE",
+    "assets/",
     "index.server.ts",
     "server/"
   ],

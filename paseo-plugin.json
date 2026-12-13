@@ -2,6 +2,7 @@
   "id": "paseo-calendar",
   "name": "Paseo Calendar",
   "description": "Manage macOS Calendar events, Reminders, aliases, and free time slots through ekctl.",
+  "icon": "assets/icon.png",
   "requirements": {
     "paseo": ">=0.21.2"
   }
