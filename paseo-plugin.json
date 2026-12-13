@@ -2,12 +2,6 @@
   "id": "paseo-ekctl",
   "name": "Paseo ekctl",
   "description": "Manage macOS Calendar events, Reminders, aliases, and free time slots through ekctl.",
-  "translations": {
-    "zh-CN": {
-      "name": "Paseo ekctl",
-      "description": "通过 ekctl 管理 macOS 日历日程、提醒事项、别名与空闲时段。"
-    }
-  },
   "requirements": {
     "paseo": ">=0.21.2"
   }

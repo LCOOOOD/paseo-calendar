@@ -2,8 +2,6 @@
 
 A server-only [Paseo](https://paseo.sh) plugin that exposes macOS Calendar and Reminders management to Paseo agents via [`ekctl`](https://github.com/schappim/ekctl).
 
-No UI, no extra bloat — just clean agent tools covering `ekctl`.
-
 ## Prerequisites
 
 - **macOS 13.0 (Ventura) or later** running the Paseo daemon
@@ -39,7 +37,7 @@ paseo plugin install /absolute/path/to/paseo-ekctl
 
 ### 3. Grant macOS EventKit permissions
 
-On the first read/write, macOS will prompt for **Calendars** and/or **Reminders** access. You can review permissions anytime in **System Settings → Privacy & Security → Calendars / Reminders**.
+On first use, the plugin copies the local `ekctl` binary into `~/Library/Application Support/paseo-ekctl/PaseoEkctlHelper.app` with EventKit usage descriptions and an ad-hoc `codesign` signature, then launches it through `/usr/bin/open` so macOS can prompt for **Calendars** and **Reminders** access. You can manage permissions anytime under **Paseo ekctl** in **System Settings → Privacy & Security → Calendars / Reminders**.
 
 ## Tools Provided
 

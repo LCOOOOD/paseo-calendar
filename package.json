@@ -10,7 +10,6 @@
   "files": [
     "paseo-plugin.json",
     "OVERVIEW.md",
-    "OVERVIEW.*.md",
     "README.md",
     "LICENSE",
     "index.server.ts",
