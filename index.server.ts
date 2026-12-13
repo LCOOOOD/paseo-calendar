@@ -10,7 +10,7 @@ const AGENT_INSTRUCTIONS = [
 
 export default function contribute(server: PluginServerContext) {
   if (process.platform !== "darwin") {
-    console.warn("[paseo-ekctl] Skipped attaching ekctl tools: macOS daemon required.");
+    console.warn("[paseo-calendar] Skipped attaching ekctl tools: macOS daemon required.");
     return () => {};
   }
 

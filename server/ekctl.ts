@@ -27,9 +27,9 @@ const APP_SUPPORT_DIR = join(
   homedir(),
   "Library",
   "Application Support",
-  "paseo-ekctl",
+  "paseo-calendar",
 );
-const HELPER_APP_DIR = join(APP_SUPPORT_DIR, "PaseoEkctlHelper.app");
+const HELPER_APP_DIR = join(APP_SUPPORT_DIR, "PaseoCalendarHelper.app");
 const HELPER_CONTENTS_DIR = join(HELPER_APP_DIR, "Contents");
 const HELPER_MACOS_DIR = join(HELPER_CONTENTS_DIR, "MacOS");
 const HELPER_BIN_PATH = join(HELPER_MACOS_DIR, "ekctl");
@@ -43,15 +43,15 @@ const HELPER_INFO_PLIST = `<?xml version="1.0" encoding="UTF-8"?>
   <key>CFBundleDevelopmentRegion</key>
   <string>en</string>
   <key>CFBundleDisplayName</key>
-  <string>Paseo ekctl</string>
+  <string>Paseo Calendar</string>
   <key>CFBundleExecutable</key>
   <string>ekctl</string>
   <key>CFBundleIdentifier</key>
-  <string>sh.paseo.plugin.ekctl.helper</string>
+  <string>sh.paseo.plugin.calendar.helper</string>
   <key>CFBundleInfoDictionaryVersion</key>
   <string>6.0</string>
   <key>CFBundleName</key>
-  <string>Paseo ekctl</string>
+  <string>Paseo Calendar</string>
   <key>CFBundlePackageType</key>
   <string>APPL</string>
   <key>CFBundleShortVersionString</key>
@@ -63,13 +63,13 @@ const HELPER_INFO_PLIST = `<?xml version="1.0" encoding="UTF-8"?>
   <key>LSUIElement</key>
   <true/>
   <key>NSCalendarsUsageDescription</key>
-  <string>Paseo ekctl needs access to your Calendars to view and manage events.</string>
+  <string>Paseo Calendar needs access to your Calendars to view and manage events.</string>
   <key>NSCalendarsFullAccessUsageDescription</key>
-  <string>Paseo ekctl needs full access to your Calendars to view, create, update, and delete events.</string>
+  <string>Paseo Calendar needs full access to your Calendars to view, create, update, and delete events.</string>
   <key>NSRemindersUsageDescription</key>
-  <string>Paseo ekctl needs access to your Reminders to view and manage tasks.</string>
+  <string>Paseo Calendar needs access to your Reminders to view and manage tasks.</string>
   <key>NSRemindersFullAccessUsageDescription</key>
-  <string>Paseo ekctl needs full access to your Reminders to view, create, update, complete, and delete tasks.</string>
+  <string>Paseo Calendar needs full access to your Reminders to view, create, update, complete, and delete tasks.</string>
 </dict>
 </plist>
 `;
@@ -78,7 +78,7 @@ const INSTALL_HINT =
   "ekctl was not found on this macOS daemon. Install it with `brew tap schappim/ekctl && brew install ekctl` or download a prebuilt binary from https://github.com/schappim/ekctl/releases, or set EKCTL_BIN to the binary path.";
 
 const PERMISSION_HINT =
-  "macOS denied EventKit access for Paseo ekctl. Grant permission to 'Paseo ekctl' in System Settings -> Privacy & Security -> Calendars and/or Reminders, then retry.";
+  "macOS denied EventKit access for Paseo Calendar. Grant permission to 'Paseo Calendar' in System Settings -> Privacy & Security -> Calendars and/or Reminders, then retry.";
 
 interface HelperMeta {
   sourcePath: string;
@@ -278,7 +278,7 @@ export async function runEkctl(
 
   try {
     const appDir = await ensureHelperApp(binary, signal);
-    tmpDir = await mkdtemp(join(tmpdir(), "paseo-ekctl-"));
+    tmpDir = await mkdtemp(join(tmpdir(), "paseo-calendar-"));
     const stdoutPath = join(tmpDir, "stdout.txt");
     const stderrPath = join(tmpDir, "stderr.txt");
 

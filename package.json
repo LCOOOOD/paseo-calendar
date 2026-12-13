@@ -1,11 +1,11 @@
 {
-  "name": "paseo-ekctl",
+  "name": "paseo-calendar",
   "version": "0.1.0",
   "description": "Manage macOS Calendar events, Reminders, aliases, and free time slots through ekctl.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/LCOOOOD/paseo-ekctl.git"
+    "url": "git+https://github.com/LCOOOOD/paseo-calendar.git"
   },
   "files": [
     "paseo-plugin.json",

@@ -1,6 +1,6 @@
 {
-  "id": "paseo-ekctl",
-  "name": "Paseo ekctl",
+  "id": "paseo-calendar",
+  "name": "Paseo Calendar",
   "description": "Manage macOS Calendar events, Reminders, aliases, and free time slots through ekctl.",
   "requirements": {
     "paseo": ">=0.21.2"
